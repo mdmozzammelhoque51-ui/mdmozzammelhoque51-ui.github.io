@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mdmozzammelhoque51-ui.github.io/himulipi/sitemap.xml
